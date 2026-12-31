@@ -1,6 +1,8 @@
 # Revisão de segurança automática
 
-Como funciona a revisão que roda em toda mudança dos projetos desta organização. É a parte técnica do [perfil](../profile/README.md).
+> Esta revisão está sendo trocada pelo Kody, que já revisa os PRs desta organização. Projeto novo não liga mais esta aqui: siga o [passo a passo](getting-started.md). A página fica até o último app trocar.
+
+Como funciona a revisão antiga, que ainda roda nos apps que não trocaram.
 
 ## Ligar num projeto
 
