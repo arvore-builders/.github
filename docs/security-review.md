@@ -22,7 +22,7 @@ permissions:
 
 jobs:
   claude-security:
-    uses: arvore-builders/.github/.github/workflows/claude-security.yml@main
+    uses: arvoreeducacao-builders/.github/.github/workflows/claude-security.yml@main
     secrets:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       SLACK_SECURITY_WEBHOOK: ${{ secrets.SLACK_SECURITY_WEBHOOK }}
@@ -31,7 +31,7 @@ jobs:
 ## Arquitetura
 
 ```
-arvore-builders/.github  (este repositório)
+arvoreeducacao-builders/.github  (este repositório)
 ├── .github/workflows/claude-security.yml   workflow reutilizável (fonte única da lógica)
 ├── .github/security-scripts/               scripts de scan (push) e notificação
 └── workflow-templates/claude-security.yml   template oferecido ao criar repos novos
@@ -46,8 +46,8 @@ arvore-builders/.github  (este repositório)
 No plano Free, secrets de organização **não chegam em eventos `push`** em repos privados. Por isso os secrets são definidos **por repositório**:
 
 ```bash
-gh secret set ANTHROPIC_API_KEY      --repo arvore-builders/<repo>
-gh secret set SLACK_SECURITY_WEBHOOK --repo arvore-builders/<repo>
+gh secret set ANTHROPIC_API_KEY      --repo arvoreeducacao-builders/<repo>
+gh secret set SLACK_SECURITY_WEBHOOK --repo arvoreeducacao-builders/<repo>
 ```
 
 ## Ajustes opcionais

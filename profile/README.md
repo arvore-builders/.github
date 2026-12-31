@@ -16,4 +16,4 @@ Pronto. A cada mudança, uma IA procura senha exposta e falha de segurança. Se 
 
 Chame o time de tecnologia no **#security-alerts**, no Slack.
 
-Para quem mantém a revisão: [como ela funciona](https://github.com/arvore-builders/.github/blob/main/docs/security-review.md).
+Para quem mantém a revisão: [como ela funciona](https://github.com/arvoreeducacao-builders/.github/blob/main/docs/security-review.md).
