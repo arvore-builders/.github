@@ -33,7 +33,7 @@ jobs:
       - name: Checkout security scripts
         uses: actions/checkout@v4
         with:
-          repository: arvore-builders/.github
+          repository: ${{ github.repository_owner }}/.github
           ref: main
           path: .security-pipeline
 
@@ -70,7 +70,7 @@ jobs:
       - name: Checkout security scripts
         uses: actions/checkout@v4
         with:
-          repository: arvore-builders/.github
+          repository: ${{ github.repository_owner }}/.github
           ref: main
           path: .security-pipeline
 
